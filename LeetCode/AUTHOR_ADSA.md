@@ -3,7 +3,7 @@
 Track your progress on the Curated 100hrs Advanced DSA interview preparation list.
 
 ## Progress
-- **Completed:** 13 / 65 (20.0%)
+- **Completed:** 14 / 65 (21.5%)
 
 ---
 
@@ -72,7 +72,7 @@ Track your progress on the Curated 100hrs Advanced DSA interview preparation lis
 - [x] [Remove Outermost Parentheses](./C++/Easy/1078. Remove Outermost Parentheses/)
 - [ ] Score of Parentheses
 - [x] [Minimum Add to Make Parentheses Valid](./C++/Medium/957. Minimum Add to Make Parentheses Valid/)
-- [ ] Minimum Remove to Make Valid Parentheses
+- [x] [Minimum Remove to Make Valid Parentheses](./C++/Medium/1371. Minimum Remove to Make Valid Parentheses/)
 - [ ] Minimum Insertions to Balance a Parentheses String
 
 ### 📂 Module  2.3: String Reduction & Transfor
