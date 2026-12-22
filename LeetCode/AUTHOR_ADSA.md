@@ -3,7 +3,7 @@
 Track your progress on the Curated 100hrs Advanced DSA interview preparation list.
 
 ## Progress
-- **Completed:** 11 / 65 (16.9%)
+- **Completed:** 12 / 65 (18.5%)
 
 ---
 
@@ -66,7 +66,7 @@ Track your progress on the Curated 100hrs Advanced DSA interview preparation lis
 - [ ] Validate Stack Sequences
 
 ### 📂 Module  2.2: Parentheses & Bracket Patte
-- [ ] Valid Parentheses
+- [x] [Valid Parentheses](./C++/Easy/20. Valid Parentheses/)
 - [ ] Longest Valid Parentheses
 - [x] [Maximum Nesting Depth of the Parentheses](./C++/Easy/1737. Maximum Nesting Depth of the Parentheses/)
 - [x] [Remove Outermost Parentheses](./C++/Easy/1078. Remove Outermost Parentheses/)
