@@ -3,7 +3,7 @@
 Track your progress on the Curated 100hrs Advanced DSA interview preparation list.
 
 ## Progress
-- **Completed:** 12 / 65 (18.5%)
+- **Completed:** 13 / 65 (20.0%)
 
 ---
 
@@ -71,7 +71,7 @@ Track your progress on the Curated 100hrs Advanced DSA interview preparation lis
 - [x] [Maximum Nesting Depth of the Parentheses](./C++/Easy/1737. Maximum Nesting Depth of the Parentheses/)
 - [x] [Remove Outermost Parentheses](./C++/Easy/1078. Remove Outermost Parentheses/)
 - [ ] Score of Parentheses
-- [ ] Minimum Add to Make Parentheses Valid
+- [x] [Minimum Add to Make Parentheses Valid](./C++/Medium/957. Minimum Add to Make Parentheses Valid/)
 - [ ] Minimum Remove to Make Valid Parentheses
 - [ ] Minimum Insertions to Balance a Parentheses String
 
