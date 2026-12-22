@@ -8,8 +8,8 @@
 String, Stack, Bracket Sequences
 
 ### 🚀 Performance
-- **Runtime:** 364 ms
-- **Memory:** 8.6 MB
+- **Runtime:** N/A
+- **Memory:** N/A
 
 ---
 
