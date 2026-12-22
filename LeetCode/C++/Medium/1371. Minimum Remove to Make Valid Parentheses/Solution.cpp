@@ -1,22 +1,39 @@
 class Solution {
 public:
     string minRemoveToMakeValid(string s) {
-       stack<int>st;
-       unordered_set<int>indicesToRemove;
-       for(int i=0;i<s.size();i++){
-        if(s[i]=='(') st.push(i);
-        else if(s[i]==')'){
-            if(st.empty()) indicesToRemove.insert(i);
-            else st.pop();
+    string firstPass;
+    int openCount = 0;
+    for (char c : s) {
+        if (c == '(') {
+            openCount++;
+            firstPass += c;
+        } else if (c == ')') {
+            if (openCount > 0) {
+                openCount--;
+                firstPass += c;
+            }
+        } else {
+            firstPass += c;
         }
-       }
-       while(!st.empty()){ indicesToRemove.insert(st.top());st.pop();}
-       string result;
-       for(int i=0;i<s.size();i++){
-         if (indicesToRemove.find(i) == indicesToRemove.end()) {
-            result += s[i];
+    }
+      string result;
+    int closeCount = 0;
+    for (int i = firstPass.size() - 1; i >= 0; i--) {
+        char c = firstPass[i];
+        if (c == ')') {
+            closeCount++;
+            result += c;
+        } else if (c == '(') {
+            if (closeCount > 0) {
+                closeCount--;
+                result += c;
+            }
+        } else {
+            result += c;
         }
-       }
-       return result;
+    }
+
+    reverse(result.begin(), result.end());
+    return result;
     }
 };
